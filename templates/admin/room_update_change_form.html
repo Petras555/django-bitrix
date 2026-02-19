@@ -1,0 +1,14 @@
+{% extends "admin/change_form.html" %}
+{% load i18n %}
+
+{% block object-tools-items %}
+    {% if change %}
+        <li>
+            {# This link matches the 'push-single' name we defined in get_urls() #}
+            <a href="push-single/" class="historylink" style="background-color: #79aec8; color: white; font-weight: bold;">
+                Push Stage to Bitrix
+            </a>
+        </li>
+    {% endif %}
+    {{ block.super }}
+{% endblock %}
